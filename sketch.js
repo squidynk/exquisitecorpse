@@ -4,4 +4,5 @@ function setup() {
 
 function draw() {
     background(220);
+    //draw a funny face
 }
